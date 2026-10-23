@@ -20,8 +20,10 @@ The workbook contains 56 worksheets with full-precision results. The first two s
 | Table S10 | Matched-contrast robustness and signed integral errors. |
 | Table S11 | External test with frozen parameters. |
 
-File size: 1,828,920 bytes.
+File size: 1,826,908 bytes.
 
-SHA-256: `b311e757eac3ef9decf3732c2b60c82c9766117bbca2644bfcf94b3c9bccf838`
+SHA-256: `0051e2fd108ee546892ded3f992d3cea04427df168b2ba8b8a24d16624ba9427`
+
+Method codes follow the manuscript names (JointGP, IndependentGP, JointNoBorrow, SharedInterp, LIN). `DenseCohortGP` is the stationary single-unit GP trained on the 480-unit-year dense cohort; the analysis scripts label it `V4_GP`.
 
 The uploaded workbook is byte-for-byte identical to the companion workbook supplied with the manuscript. Original observations remain available from the USDA and Dryad sources cited in the repository README.
