@@ -1,0 +1,59 @@
+{
+  "seed": 20261018,
+  "locations": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    13
+  ],
+  "k": 10,
+  "repetitions": 20,
+  "schedules": [
+    "sync",
+    "stagger20",
+    "stagger"
+  ],
+  "methods": [
+    "SAITS",
+    "BRITS",
+    "BRITS_MIT"
+  ],
+  "max_time_rows": 94,
+  "max_unit_slots": 36,
+  "steps": 600,
+  "batch": 4,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "dtype": "float32",
+  "device": "cpu",
+  "torch_threads": 1,
+  "architecture": {
+    "SAITS": {
+      "d_model": 32,
+      "n_heads": 2,
+      "n_layers": 1,
+      "d_ff": 64,
+      "dropout": 0.1
+    },
+    "BRITS": {
+      "hidden_size": 32
+    },
+    "BRITS_MIT": {
+      "hidden_size": 32,
+      "mit_weight": 1.0
+    }
+  },
+  "train": "Same six eligible outer-training locations and nested inner-OOF HGB priors as original GP. Location-balanced site-year episodes, exact saved 10-support contexts, three schedules mixed, fixed 600 updates. No outer model selection, early stopping, hyperparameter search or held-out calibration.",
+  "preprocessing": "One residual mean/std fitted to all outer-training nodes only. Signed-log residual to frozen HGB prior; no per-unit all-year target summary at test. Real site-year common-date rank grid, not invented daily observations. Metadata-only maxima define padding.",
+  "channels": "All active units jointly imputed. Each training episode randomly places/permutates units among all 36 slots, including slots31-36. Test uses saved u order in firstm slots. No learned physical/unit-ID meaning; augmentation does not guarantee exact permutation invariance.",
+  "time": "SAITS uses canonical date-rank sinusoidal positions; unequal calendar intervals remain a limitation. BRITS temporal decay uses actual elapsed calendar days in both directions. Padding is not a target.",
+  "objectives": "SAITS: canonical three-reconstruction ORT + MIT over artificial hidden training nodes. BRITS: canonical reconstruction +0.1 bidirectional consistency. BRITS_MIT: prespecified sensitivity with same BRITS architecture, initialization and episodes, plus hidden-training-node MAE weight1. All three variants retained; no winner selection.",
+  "inference": "Only own and other units selected/counted supports plus archived HGB prior. No test fitting or supervised update. Known support values inserted solely for complete-window budgets. Point signed-log inverse, no output clipping/smearing.",
+  "evaluation": "Exact existing common-unmeasured unit/rep/row_id across all three schedules. 20-support-repeat median per unit -> unit median per location -> seven-location median; pooled results separate. Saved GP results only, never GP inference. Windows are observed-date trapezoidal references, not daily or annual truth.",
+  "randomness": "One training seed per outer model family; 20 repetitions are support allocations, not independent model retrainings. BRITS and BRITS_MIT share initialization and episode stream.",
+  "status": "Frozen before any deep-learning test results. Bounded architecture comparison, not exhaustive optimized state-of-the-art benchmarking."
+}

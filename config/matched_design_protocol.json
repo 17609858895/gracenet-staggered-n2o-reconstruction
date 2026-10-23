@@ -1,0 +1,49 @@
+{
+  "seed": 20261018,
+  "k": 10,
+  "repetitions": 20,
+  "steps": 100,
+  "batch": 2,
+  "lr": 0.03,
+  "query_cap": 64,
+  "mkl_threading_layer": "SEQUENTIAL",
+  "schedules": [
+    "sync",
+    "stagger20",
+    "stagger"
+  ],
+  "methods": [
+    "LIN",
+    "V4_GP",
+    "IndependentGP",
+    "JointGP",
+    "JointNoBorrow",
+    "SharedInterp"
+  ],
+  "locations": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    13
+  ],
+  "groups": 30,
+  "units": 444,
+  "rows": 23724,
+  "scientific_unit": "Site x EU x Treatment x calendar year; some EU IDs are treatment aggregates. A selected unit-day is NOT a verified single chamber operation.",
+  "eligibility": "Existing dense units; site-years with >=3 units and >=30 dates observed for EVERY included unit and span >=120 days. Eligibility uses availability, never flux values.",
+  "schedules_definition": "Split sorted COMMON real dates into 10 contiguous date-rank strata (not equal calendar bins). Sync takes one shared date/stratum. stagger20 balances units across up to 2 dates/stratum. stagger balances units across all available dates/stratum. Exactly 10 observations/unit in every arm. No label-adaptive sampling.",
+  "comparison": "Full 3x6 factorial. Primary endpoint common-unmeasured rows per unit across ALL 3 schedules, identical labels for methods within a schedule. Also native unmeasured metrics and complete-window reference budgets. Cross-unit support at a target query date is legitimate only if selected and counted.",
+  "train": "Each outer location entirely excluded. Reuse verified 3-inner-location-group HGB priors from earlier pilot. Two GP models trained with same balanced location/site-year episodes, mixed schedules, fixed 100 Adam steps, 2 episodes/step. Query cap64 selected without labels for training joint NLL. No outer tuning.",
+  "kernel": "Joint covariance a_shared^2 Matern32(t,tprime;ell_shared) + delta(unit,unitprime)*(a_private^2 Matern32(t,tprime;ell_private)+b^2). IndependentGP sets shared amplitude to zero and fits its own parameters. JointNoBorrow keeps learned joint within-unit marginal covariance but zeroes ALL between-unit covariances at inference.",
+  "mean": "Global bounded intercept + positive bounded slope times strictly nested HGB prior. All local unit offsets/temporal states inferred ONLY from selected supports.",
+  "control": "V4_GP uses saved stationary_nll hyperparameters, refits no outer data. SharedInterp subtracts each unit support mean residual, averages centered residuals on sampled dates, interpolates shared series, adds own support mean and HGB prior. LIN raw linear interpolation.",
+  "endpoints": "Primary paired location median common-query signed-log R2 and complete-window budget APE. Raw R2, MAE, absolute budget error, >50% APE risk, field-visit count and both macro/pooled summaries always reported. Known supports inserted only for complete-window budget.",
+  "novelty": "Development feasibility pilot on already-inspected network. Multi-output GP is existing methodology. No claim of blind validation, active-learning algorithm, true annual budget, equal field cost, or global-first novelty.",
+  "data_sha256": "e61c18443042b10e4eb5f2aa1f4b71d13cf6bdc737bfd1cf542ad17c76b612a3",
+  "dense_sha256": "d55e5ea59b4cc3ae531d4d2d6c5f59d1cafa475892e023fbae3847334fd6aadb",
+  "outer_prior_sha256": "181ace4c5a646962a383afa7fe909d0c62688e2de8f98c9850d085c649e841a4",
+  "source_sha256": "7eb2531521b8ec2d115f2ae7cbfb91b5ff0a8e4c56deb84ea1cbc3c71f46c237"
+}

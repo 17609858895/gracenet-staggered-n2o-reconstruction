@@ -1,0 +1,158 @@
+[
+  {
+    "file": "scripts/analyze_v6_information_borrowing.py",
+    "source_sha256": "af5c50ea042f63a55b0794468ede96b4396a295419288db624214a6c4b3d2e22",
+    "release_sha256": "af5c50ea042f63a55b0794468ede96b4396a295419288db624214a6c4b3d2e22",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/analyze_v8_event_performance.py",
+    "source_sha256": "359b61edd04e1fb5032cb478bb33681e176636a3932dbc0ccafe55fd093deccb",
+    "release_sha256": "359b61edd04e1fb5032cb478bb33681e176636a3932dbc0ccafe55fd093deccb",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/analyze_v8_observational_mechanism.py",
+    "source_sha256": "17e64bdb76cd20cf8eb27724b430b1f2fbd8127ea66f7131b0400432208d2d30",
+    "release_sha256": "17e64bdb76cd20cf8eb27724b430b1f2fbd8127ea66f7131b0400432208d2d30",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/analyze_v9_training_fit.py",
+    "source_sha256": "6956ae6a67451472843e7bf8142c334cec0594ebfc1669f53f3910130789b445",
+    "release_sha256": "6956ae6a67451472843e7bf8142c334cec0594ebfc1669f53f3910130789b445",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/audit_cross_unit_exports.py",
+    "source_sha256": "c71506846842dcb1dab478a18ce32166ef69867c1449bbc1e7fa6c201ab099ce",
+    "release_sha256": "c71506846842dcb1dab478a18ce32166ef69867c1449bbc1e7fa6c201ab099ce",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/benchmark20.py",
+    "source_sha256": "c360c3fee830bc7fbe023a9ed9c5d5b601874ce40e281fc6d0594d17cac364eb",
+    "release_sha256": "c360c3fee830bc7fbe023a9ed9c5d5b601874ce40e281fc6d0594d17cac364eb",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/benchmark_cross_unit_design.py",
+    "source_sha256": "7eb2531521b8ec2d115f2ae7cbfb91b5ff0a8e4c56deb84ea1cbc3c71f46c237",
+    "release_sha256": "7eb2531521b8ec2d115f2ae7cbfb91b5ff0a8e4c56deb84ea1cbc3c71f46c237",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/benchmark_learned_event_gp.py",
+    "source_sha256": "8f3832fcda36ea41ac5b74fadfc94086ccb4bee381ce4c1004e8027aee6cb9ee",
+    "release_sha256": "8f3832fcda36ea41ac5b74fadfc94086ccb4bee381ce4c1004e8027aee6cb9ee",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/check_cross_unit_inputs.py",
+    "source_sha256": "52ab73a5b60207f0d9a39bfae9e1bf1809820b3abc06e765a5f25053bd21b030",
+    "release_sha256": "52ab73a5b60207f0d9a39bfae9e1bf1809820b3abc06e765a5f25053bd21b030",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/evaluate_v6_outputs.py",
+    "source_sha256": "a96afd028e9a012af750225f981ce4ebddb8e80d022b21e721641c4973308f93",
+    "release_sha256": "a96afd028e9a012af750225f981ce4ebddb8e80d022b21e721641c4973308f93",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/external_validation_20261021.py",
+    "source_sha256": "078bf5b0c578d859515d2837b41355e826172ce529ffd88b52aa2f7564647f9e",
+    "release_sha256": "078bf5b0c578d859515d2837b41355e826172ce529ffd88b52aa2f7564647f9e",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/pilot_feasibility.py",
+    "source_sha256": "6a64f8353e8bd3413eceb2da5553e5b174f8cc9d4ebd900c0cf0af01ec6024f4",
+    "release_sha256": "6a64f8353e8bd3413eceb2da5553e5b174f8cc9d4ebd900c0cf0af01ec6024f4",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/prepare_pulse_feasibility.py",
+    "source_sha256": "680a413b12b8f966117d98e33c6300400ead6da97ab2e307a1c3048b3171f4e5",
+    "release_sha256": "680a413b12b8f966117d98e33c6300400ead6da97ab2e307a1c3048b3171f4e5",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/prepare_v8_mechanism.py",
+    "source_sha256": "bf1a933c50289aab7999bf29e74437368258aa4f125040031499d8961c6e8198",
+    "release_sha256": "bf1a933c50289aab7999bf29e74437368258aa4f125040031499d8961c6e8198",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/revision20261021_matched_budget_analysis.py",
+    "source_sha256": "67de20e3d51c9635c470c1d330489d130ec7c489b0f2595f730004c8e5566979",
+    "release_sha256": "67de20e3d51c9635c470c1d330489d130ec7c489b0f2595f730004c8e5566979",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/run_pulse_feasibility.py",
+    "source_sha256": "34731deaea71360cddae962f3ca772929f19984523fd21eec74041fdee06c9a9",
+    "release_sha256": "34731deaea71360cddae962f3ca772929f19984523fd21eec74041fdee06c9a9",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/summarize_cross_unit_design.py",
+    "source_sha256": "2f6c18a11030e603a537aca4164adc904abb925c59c3b8a2abc59837d479912d",
+    "release_sha256": "2f6c18a11030e603a537aca4164adc904abb925c59c3b8a2abc59837d479912d",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/summarize_v6_outputs.py",
+    "source_sha256": "b98f2618928e3ac731c58bcb003d76b42e1e179afc4f40a45b018f08e8f37b2b",
+    "release_sha256": "b98f2618928e3ac731c58bcb003d76b42e1e179afc4f40a45b018f08e8f37b2b",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/summarize_v9_deep.py",
+    "source_sha256": "3ef7de72482bed9192b7d11fc4b134cb27e6f16e52b7aef8f40077d4d2bc0e46",
+    "release_sha256": "3ef7de72482bed9192b7d11fc4b134cb27e6f16e52b7aef8f40077d4d2bc0e46",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/train_v9_deep_baselines.py",
+    "source_sha256": "211063caee38d015e56b3f0e14bbdeb1e421a2f2560910303640f42ff3935774",
+    "release_sha256": "211063caee38d015e56b3f0e14bbdeb1e421a2f2560910303640f42ff3935774",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/v9_deep_data.py",
+    "source_sha256": "d886b4dc1a3ab17bdbdafb5139f50adf79fd4527f814dcd530ae0170d3cd678d",
+    "release_sha256": "d886b4dc1a3ab17bdbdafb5139f50adf79fd4527f814dcd530ae0170d3cd678d",
+    "status": "unchanged"
+  },
+  {
+    "file": "scripts/v9_deep_models.py",
+    "source_sha256": "8cad2580802f961fa3b519104ebd846c10b02e8ed13ce43d8779c1daec92db2f",
+    "release_sha256": "8cad2580802f961fa3b519104ebd846c10b02e8ed13ce43d8779c1daec92db2f",
+    "status": "unchanged"
+  },
+  {
+    "file": "evidence/data_check/review_data.py",
+    "source_sha256": "02613bcbcae54ed5a1f8a01cb2427ef8765f1b5b35682ecc63db558982f0b9a3",
+    "release_sha256": "02613bcbcae54ed5a1f8a01cb2427ef8765f1b5b35682ecc63db558982f0b9a3",
+    "status": "unchanged"
+  },
+  {
+    "file": "evidence/data_check/candidate_observed_treatment_day.py",
+    "source_sha256": "8e65e0a0b59c4bac6c8ea6d4c898b479cbc8ed6a3091e2549bb7ec5d4c3c7b7b",
+    "release_sha256": "8e65e0a0b59c4bac6c8ea6d4c898b479cbc8ed6a3091e2549bb7ec5d4c3c7b7b",
+    "status": "unchanged"
+  },
+  {
+    "file": "evidence/data_check/validate_candidate_keys.py",
+    "source_sha256": "0573fb58821e3bb6cab6ca6715c9593db15b79248a7db36a758ee84d8e13bf1d",
+    "release_sha256": "0573fb58821e3bb6cab6ca6715c9593db15b79248a7db36a758ee84d8e13bf1d",
+    "status": "unchanged"
+  },
+  {
+    "file": "evidence/data_check/review_event_budget.py",
+    "source_sha256": "5e55de004b5ec0cf74ea7a64d3642979b8bc27843ae676f93d0b2ecc7ae1b44e",
+    "release_sha256": "5e55de004b5ec0cf74ea7a64d3642979b8bc27843ae676f93d0b2ecc7ae1b44e",
+    "status": "unchanged"
+  }
+]
