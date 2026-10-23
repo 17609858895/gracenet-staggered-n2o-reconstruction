@@ -1,8 +1,12 @@
 # Staggered observations and cross-unit N₂O reconstruction
 
-Core analysis code accompanying **Staggered observations enable cross-unit reconstruction of nitrous oxide fluxes at a fixed budget**, by Chong Liu.
+Core analysis code and supplementary tables accompanying **Staggered sampling improves cross-unit nitrous oxide reconstruction at a fixed measurement count**, by Chong Liu.
 
 The scientific question is how a fixed number of observations per experimental unit should be distributed across dates when a reconstruction model can share information among units. The code implements the matched synchronized/staggered comparison, shared and unit-specific Gaussian processes, no-borrowing controls, deep residual imputers, measured-window integration, and location-level evaluation. The Gaussian-process family is established methodology; the study evaluates its interaction with observation allocation.
+
+## Supplementary tables
+
+The manuscript companion workbook is available at [supplementary/Supplementary_Tables.xlsx](supplementary/Supplementary_Tables.xlsx?raw=true). It contains Tables S1–S11 and copies of main Tables 1 and 2 across 56 worksheets. See the [workbook index and checksum](supplementary/README.md).
 
 ## What is included
 
@@ -12,7 +16,7 @@ The scientific question is how a fixed number of observations per experimental u
 - A runnable synthetic example of conditional reconstruction and two information-use checks.
 - A portable KBS external-test entry point that reuses the original functions and frozen parameters.
 
-This is a code release. It does not redistribute raw observations, full prediction caches, manuscripts, figures, or local working history. Source data remain at the repositories below. Full end-to-end recomputation requires downloading the data and creating the intermediate artifacts in [REPRODUCE.md](REPRODUCE.md); the small example is an execution check, not a reproduction of the manuscript's accuracy estimates.
+This repository provides core code and supplementary result tables. It does not redistribute raw observations, full prediction caches, manuscripts, figures, or local working history. Source data remain at the repositories below. Full end-to-end recomputation requires downloading the data and creating the intermediate artifacts in [REPRODUCE.md](REPRODUCE.md); the small example is an execution check, not a reproduction of the manuscript's accuracy estimates.
 
 ## Quick start
 
