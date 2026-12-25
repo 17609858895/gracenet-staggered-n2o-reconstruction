@@ -72,6 +72,15 @@ The portable wrapper reuses the unmodified external estimator, data adapter, fro
 
 The archived `external_validation_20261021.py` main routine additionally expects an EFELE dataset in the original sibling-project layout. That historical two-dataset main routine is preserved for traceability; the portable KBS wrapper avoids requiring that unrelated input for the experiment reported in this manuscript. The wrapper does not reclassify the post hoc subset comparison as pre-specified.
 
+## 7. Treatment contrasts, visit cost and timing of measurements in other plots
+
+```bash
+python scripts/analyze_treatment_contrasts_20261126.py
+python scripts/analyze_same_day_information_20261225.py
+```
+
+The first script compares reconstructed and reference budget differences between treatments (Table S12) and expresses the cost of each schedule relative to synchronized sampling (Table S8c). It reads `all_runs.parquet` and `sampling_costs.csv` of the matched task and `results/v6_output_scope_20261017/all_runs.parquet`. The second script classes each withheld measurement by the time to the nearest measurement in another unit (Table S13) and reads `data.parquet`, `contexts.parquet` and the `outer_*/query_predictions.parquet` files of the matched task. Neither script fits a model or changes a prediction. Both analyses were added after the main comparison.
+
 ## Verification scope
 
 The release was checked by parsing every Python source, executing the synthetic information-use example and recomputing the KBS comparisons against the saved results. A complete GRACEnet or deep-model retraining was not repeated for this release. Numerical reproducibility of a fresh full fit also depends on the recorded library versions, CPU threading and input files. This document describes the dependencies and run order, rather than promising a one-command complete reproduction.
